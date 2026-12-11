@@ -1,0 +1,29 @@
+[E5] 18 execuções (9 pendentes)
+  E5 l2_1e-4                      semente 1: F1 dev = 0.6168  (0.8 min)
+  E5 l2_1e-4                      semente 0: F1 dev = 0.6131  (0.8 min)
+  E5 dropout_palavra0.1           semente 0: F1 dev = 0.5960  (1.6 min)
+  E5 l2_1e-4                      semente 2: F1 dev = 0.6044  (1.6 min)
+  E5 dropout_palavra0.1           semente 1: F1 dev = 0.5839  (2.4 min)
+  E5 dropout_palavra0.1           semente 2: F1 dev = 0.5935  (2.5 min)
+  E5 dropout0.5+palavra0.1        semente 0: F1 dev = 0.5719  (4.0 min)
+  E5 dropout0.5+palavra0.1        semente 1: F1 dev = 0.5808  (4.0 min)
+  E5 dropout0.5+palavra0.1        semente 2: F1 dev = 0.5825  (5.6 min)
+
+Resumo E5 (média ± dp do F1 no dev, 3 sementes):
+  l2_1e-4                      0.6114 ± 0.0063
+  dropout0.3                   0.5954 ± 0.0112
+  dropout_palavra0.1           0.5911 ± 0.0064
+  dropout0.5+palavra0.1        0.5784 ± 0.0057
+  dropout0.5                   0.5729 ± 0.0051
+  nenhuma                      0.5610 ± 0.0119
+[E6] 10 execuções (10 pendentes)
+  E6 inicial                      semente 1: F1 dev = 0.4843 | F1 teste = 0.5775  (0.9 min)
+  E6 inicial                      semente 0: F1 dev = 0.5202 | F1 teste = 0.5731  (0.9 min)
+  E6 inicial                      semente 2: F1 dev = 0.5487 | F1 teste = 0.5680  (1.7 min)
+  E6 inicial                      semente 3: F1 dev = 0.5062 | F1 teste = 0.5862  (1.7 min)
+  E6 inicial                      semente 4: F1 dev = 0.5032 | F1 teste = 0.5620  (2.6 min)
+  E6 final                        semente 0: F1 dev = 0.6131 | F1 teste = 0.6665  (2.6 min)
+  E6 final                        semente 1: F1 dev = 0.6168 | F1 teste = 0.6551  (3.4 min)
+  E6 final                        semente 2: F1 dev = 0.6044 | F1 teste = 0.6643  (3.4 min)
+  E6 final                        semente 3: F1 dev = 0.6083 | F1 teste = 0.6730  (4.3 min)
+  E6 final                        semente 4: F1 dev = 0.6179 | F1 teste = 0.6773  (4.3 min)

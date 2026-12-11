@@ -1,0 +1,5 @@
+# Testado com Python 3.13 em CPU (sem GPU).
+torch>=2.2        # testado com 2.15.0
+seqeval==1.2.2    # F1 por entidade (padrão CoNLL)
+numpy>=1.26
+matplotlib>=3.8   # apenas para os gráficos (experimentos/analisar.py)

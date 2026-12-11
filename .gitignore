@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dados/*.conll
+dados/*.pt
+modelos/
+resultados/manual/
+*.tmp
+.venv/
